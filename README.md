@@ -103,7 +103,7 @@ The comparison is conditional on the information a program has at sign-up; riche
 
 ## AI Use Statement
 
-Generative AI (Claude) was used as a coding, learning, and editing assistant: for Python syntax and package questions (reading Stata files with pyreadstat, household-grouped cross-validation with GroupKFold, 2SLS with linearmodels, causal forests with EconML); for implementing and understanding the classification, causal inference, and heterogeneity methods and their mathematical notation; and for editing notebook and README structure and text. All analysis decisions, code, and interpretations were reviewed and verified by the author.
+Generative AI (Claude) was used as a coding, editing, and learning assistant for Python syntax and package questions. All analysis decisions, code, and interpretations were reviewed and verified by the author.
 
 ## License
 
